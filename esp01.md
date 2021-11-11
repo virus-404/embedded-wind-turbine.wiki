@@ -1,6 +1,7 @@
 wiii
 
-#conectwhit arduino IDE
+# conect whit arduino IDE
+
 # WIFI 
 ##  as Acces Point
 ## as Client
