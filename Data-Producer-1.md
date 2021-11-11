@@ -19,6 +19,7 @@ se divide  en los sketch que prueban cada componente en arduino , implementacion
 # ESP01-HTML
 
 # module DHT11
+[HDT11](https://programarfacil.com/blog/arduino-blog/sensor-dht11-temperatura-humedad-arduino/)
 
 ## On arduino
 ## On ESP01
