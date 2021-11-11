@@ -20,10 +20,26 @@ We implement this module on a breadboard adjusting the cables so that the ESP01 
 The process for the construction of the data producer 1 module will be the following:
 
 
-se divide  en los sketch que prueban cada componente en arduino , implementacion en esp01, integracion , construccion para prueba de producto final
+<img src="https://user-images.githubusercontent.com/47976279/141380260-93ddd67a-0198-4a88-a852-43685ebb69f8.png" width="500" height="400" />
+
+* Separate the module into three stages
+
+> 1.  DHT11 1. 
+> 2.  Wifi
+> 3.  LCD Screen
+* Do tests on arduino
+* Change to ESP01
+* Create a DP1_test.ino
+* Make DP1_final.ino
+
 
 # ESP01-HTML
 
+```C
+#include <DHT.h>
+#include <DHT_U.h>
+#include <ESP8266WiFi.h>
+```
 # module DHT11
 [HDT11](https://programarfacil.com/blog/arduino-blog/sensor-dht11-temperatura-humedad-arduino/)
 
