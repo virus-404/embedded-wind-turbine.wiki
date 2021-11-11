@@ -1,9 +1,13 @@
 # INICIO
-In this wiki we will explain in depth the implementation process of the data producer 1 module that is part of the schematic seen in QQQQ.
+In this wiki we will explain in depth the implementation process of the data producer 1 module that is part of the schematic seen in [HOME](https://github.com/virus-404/embedded-wind-turbine/wiki).
 
 To fully understand the information that will be shown below, it is recommended to have read the following pages of this wiki:
+* [ESP_01 component](https://github.com/virus-404/embedded-wind-turbine/wiki/esp01)
+* [DHT Component]()
+* [LCD Screen Component]()
+* [Wifi configuration]()
 
-*[ESP_01 component] (https://github.com/virus-404/embedded-wind-turbine/wiki/esp01)
+
 explicar  el proceso que llevo a la i mplementacion del  Data PRoducer 1 
 
 
