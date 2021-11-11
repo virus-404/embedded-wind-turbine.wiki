@@ -23,3 +23,7 @@ se divide  en los sketch que prueban cada componente en arduino , implementacion
 ## On arduino
 ## On ESP01
 ## Implementando usando ESP01-HTML
+
+# LCD Screen
+[lcd Biblioteca](https://www.arduino.cc/reference/en/libraries/sparkfun-graphic-lcd-serial-backpack/)
+[lcd page](https://blog.bricogeek.com/noticias/tutoriales/tutorial-arduino-pantalla-serial-lcd-128x64/)
