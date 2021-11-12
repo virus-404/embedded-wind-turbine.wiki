@@ -55,6 +55,30 @@ WiFiServer server(80);
 
 We started including the library for ESP 01 and the initial parameters that were explained [wifi implementation](https://github.com/virus-404/embedded-wind-turbine/wiki#WIFI-implementación) and [fixed ip](https://github.com/virus-404/embedded-wind-turbine/wiki#WIFI-implementación##Fixed-IP)
 
+In our setup function we initialize the serial communication and we will connect to the Wifi network that we added previously. This procedure is the same as shown in [Serial communication](https://github.com/virus-404/embedded-wind-turbine/wiki#Serial-comunication) and in [wifi implementation](https://github.com/virus-404/embedded-wind-turbine/wiki#WIFI-implementación) (respectively).
+Finally we start our server with the command `server.begin ()`
+
+```C
+  Serial.begin(115200);
+  delay(10);
+
+  Serial.println();
+  Serial.print("Intentando conectar a ");
+  Serial.println(ssid);
+  
+  WiFi.mode(WIFI_STA);
+  WiFi.config(ip, gateway, subnet);
+  WiFi.begin(ssid, password);
+ 
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(500);
+    Serial.print(".");
+  }
+
+  server.begin();
+```
+
+
 # module DHT11
 [HDT11](https://programarfacil.com/blog/arduino-blog/sensor-dht11-temperatura-humedad-arduino/)
 
