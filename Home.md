@@ -97,7 +97,7 @@ void setup() {
 void loop() {
   // put your main code here, to run repeatedly:
 }
-
+```
 ## Fixed IP
 
 # I2C comunication
