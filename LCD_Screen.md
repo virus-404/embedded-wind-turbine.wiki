@@ -8,7 +8,7 @@ descargable desde el [github](https://github.com/sparkfun/GraphicLCD_Serial_Back
 
 # Comandos
 
-#programacion en Arduino
+# Programacion en Arduino
 
 ## Modo serial
 
