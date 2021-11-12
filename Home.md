@@ -23,7 +23,42 @@ Welcome to the embedded-wind-turbine wiki!
 [link1](https://www.luisllamas.es/esp8266-esp32/page/7/)
 ## As Acess Point (Wifi_AP)
    In this part, we will present the code for implementing an access point on arduino
-    ![Code for access point](/Users/mfoulouyvesmarcel/Desktop/Accespoint.png)
+
+#include <ESP8266WiFi.h>
+#include <Ticker.h>
+
+Ticker tickerFunction;
+
+
+void clientsConnected(){
+  Serial.printf("Stations connected = %d\n", WiFi.softAPgetStationNum());
+}
+
+
+IPAddress local_ip(192,168,100,1);
+IPAddress gateway(192,168,100,255);
+IPAddress subnet(255,255,255,0);
+
+void setup() {
+  // put your setup code here, to run once:
+   Serial.begin(115200);
+   Serial.println();
+
+   Serial.printf("setting soft-ap configuration .... ");
+   Serial.println(WiFi.softAPConfig(local_ip, gateway, subnet) ? "ready" : "failed");
+
+   Serial.print("setting soft-Ap.... ");
+   Serial.println(WiFi.softAP("ESPsoftAP_01") ? "ready" : "failed");
+
+   Serial.print("soft-ap ip address = .... ");
+   Serial.println(WiFi.softAPIP());
+   
+   tickerFunction.attach(3, clientsConnected);
+}
+
+void loop() {
+  // put your main code here, to run repeatedly:
+}
 ## As Station (Wifi_STA)
 ## Fixed IP
 
