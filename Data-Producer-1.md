@@ -199,11 +199,81 @@ To implement the previous code in Esp01 you only need to add the following libra
 
 We can load the code to Esp 01 as taught in the microcontroller [wiki](https://github.com/virus-404/embedded-wind-turbine/wiki/esp01);  we use the arduino as a serial connector and see the same result on the screen
 
-![HDT11_esp01](https://user-images.githubusercontent.com/47976279/141449950-bfcb38cf-8cfe-42f8-8063-b4e09885e227.jpeg)
 
-## Implementando usando ESP01-HTML
+<img src="https://user-images.githubusercontent.com/47976279/141450676-0578c568-523e-4c76-be77-0eb8d445cca8.jpeg
+" width="600" height="400" />
+
+
+## Implementation using ESP01-HTML
+Now we join the code implemented in [ESP01-HTML](https://github.com/virus-404/embedded-wind-turbine/wiki/Data-Producer-1#ESP01-HTML) with the DHT11 code in Esp01. The code is in this link
+
+```C
+void loop() {
+  // Esperamos nuevo cliente
+  WiFiClient client = server.available();
+  
+  if (client) {
+    Serial.println("Nuevo cliente");
+    boolean blank_line = true;
+    while (client.connected()) {
+      if (client.available()) {
+        char c = client.read();
+        if (c == '\n' && blank_line) {
+            // Sensor readings may also be up to 2 seconds 'old' (its a very slow sensor)
+            float h = dht.readHumidity();
+            // Read temperature as Celsius (the default)
+            float t = dht.readTemperature();
+            // Check if any reads failed and exit early (to try again).
+            if (isnan(h) || isnan(t)) {
+              Serial.println("Error al leer del sensor DHT!");
+              strcpy(celsiusTemp,"Failed");
+              strcpy(humidityTemp, "Failed");         
+            }
+            else{
+                  // Computes temperature values in Celsius + Fahrenheit and Humidity
+                  float hic = dht.computeHeatIndex(t, h, false);       
+                  dtostrf(hic, 6, 2, celsiusTemp);             
+                  dtostrf(h, 6, 2, humidityTemp);
+                }
+            client.println("HTTP/1.1 200 OK");
+            client.println("Content-Type: text/html");
+            client.println("Connection: close");
+            client.println();
+            // Creamos el html para enviar
+            client.println("<!DOCTYPE HTML>");
+            client.println("<html>");
+            client.println("<head></head><body bgcolor='#3523E0'><h1>Edferoca</h1><h2>ESP8266 - Humedad y temperatura</h2><h4>Temperature in Celsius: ");
+            client.println(celsiusTemp);
+            client.println("*C</h4><h4>Humidity: ");
+            client.println(humidityTemp);
+            client.println("%</h4><h4>");
+            client.println("</body></html>");     
+            break;
+        }
+        if (c == '\n') {
+          // when starts reading a new line
+          blank_line = true;
+        }
+        else if (c != '\r') {
+          // when finds a character on the current line
+          blank_line = false;
+        }
+      }
+    }  
+    // Cerrando conexión con el cliente
+    delay(1);
+    client.stop();
+    Serial.println("Cliente desconectado.");
+  }
+}   
+```
+
+the code only combines both arts of the code allowing to write in the html the values ​​that arrive at the GPIO02 port
+
+
 
 # LCD Screen
 [lcd Biblioteca](https://www.arduino.cc/reference/en/libraries/sparkfun-graphic-lcd-serial-backpack/)
+
 
 [lcd page](https://blog.bricogeek.com/noticias/tutoriales/tutorial-arduino-pantalla-serial-lcd-128x64/)
