@@ -1,9 +1,7 @@
 In this sections it is going to be explained the insides of DHT11 sensor.
 
-
+###Introduction to DHT11
 The sensor specs are as follow: 
-
-
 
 Although the sensor is digital the accuracy is not its strength, it can do the job in a warm weather such as Spain. 
 Once the specs are explained, it's time to understand how the sensor transmits its data. As mentioned in the previous specs' sheet the signal it digital. As a consequence there is an encoding for the information transmition. According to the schematics of the manufacturer. The transmition consist of 5 bytes in the following order: 
@@ -12,6 +10,12 @@ Once the specs are explained, it's time to understand how the sensor transmits i
  3) 8 bits of integer (temperature side)
  4) 8 bits for the decimal (temperature side)
  5) 8 bits for party (to check that no data corruption occurred)
+
+###How to connect the DHT11 to the Arduino 
+
+English
+The DHT11 model has 3 pins, GND grounding, for DATA data and for VCC power (from 3.5V to 5V). In the following image you can see the connection scheme with Arduino.
+
 
 
 
