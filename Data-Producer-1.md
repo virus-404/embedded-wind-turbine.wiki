@@ -183,6 +183,11 @@ void loop() {
 }
 ```
 
+first we make a delay of five second (recommended by the library), after we read the data of sensor with `dht.readHumidity()`  and `dht.readTemperature()` for the function **`dht.readTemperature()`** the value by default(**false**) send the data in celsius and (**true**) in Fahrenheit.
+
+after, we make a data confirmation to be secure tu recive the correcet data.
+
+
 
 ## On ESP01
 ## Implementando usando ESP01-HTML
