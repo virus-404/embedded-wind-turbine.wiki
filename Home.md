@@ -23,7 +23,7 @@
 ![]([[/Users/mfoulouyvesmarcel/Desktop/Accespoint.png]])
 ## As Acess Point (Wifi_AP)
    In this part, we will present the code for implementing an access point on arduino
-
+```
 #include <ESP8266WiFi.h>
 #include <Ticker.h>
 
@@ -59,6 +59,8 @@ void setup() {
 void loop() {
   // put your main code here, to run repeatedly:
 }
+
+```
 ## As Station (Wifi_STA)
 ## Fixed IP
 
