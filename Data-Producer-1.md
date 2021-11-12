@@ -195,6 +195,12 @@ you should see  something like this on serial monitor:
 " width="800" height="350" />
 
 ## On ESP01
+To implement the previous code in Esp01 you only need to add the following library: `#include <ESP8266WiFi.h>`; The pin should not be changed since for Esp01 the **gpio02** is also identified with the **pin 2**.
+
+We can load the code to Esp 01 as taught in the microcontroller [wiki](https://github.com/virus-404/embedded-wind-turbine/wiki/esp01);  we use the arduino as a serial connector and see the same result on the screen
+
+![HDT11_esp01](https://user-images.githubusercontent.com/47976279/141449950-bfcb38cf-8cfe-42f8-8063-b4e09885e227.jpeg)
+
 ## Implementando usando ESP01-HTML
 
 # LCD Screen
