@@ -65,6 +65,7 @@ void loop() {
 ## As Station (Wifi_STA)
    In this part, we will present the code for implementing It as a station
    
+```
    #include <ESP8266WiFi.h>
 #include <Ticker.h>
 
@@ -98,6 +99,7 @@ void loop() {
   // put your main code here, to run repeatedly:
 }
 ```
+
 ## Fixed IP
 
 # I2C comunication
