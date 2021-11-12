@@ -4,11 +4,13 @@ In this sections it is going to be explained the insides of DHT11 sensor.
 The sensor specs are as follow: 
 
 | Spec | Values          |
+-------------
 | ------------- | ----------- |
 | Power | 3.5V to 5V |
 | Consumption | 2.5mA |
 | Output signal | Digital |
-| **Temperature**     |  |
+| **Temperature**    |
+-------------
 | Range | 0º to 50ºC|
 | Precision | at 25ºC ± 2ºC |
 | Resolution | 1ºC (8-bit) |
