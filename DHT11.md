@@ -29,7 +29,7 @@ Once the specs are explained, it's time to understand how the sensor transmits i
 ### How to connect the DHT11 to the Arduino 
 The DHT11 model has 3 pins, GND grounding, for DATA data and for VCC power (from 3.5V to 5V). In the following image you can see the connection scheme with Arduino.
 
-https://github.com/virus-404/embedded-wind-turbine/blob/main/media/connectionDHT11.png
+[image](https://github.com/virus-404/embedded-wind-turbine/blob/main/media/connectionDHT11.png)
 
 ### DHT11's libraries
 
