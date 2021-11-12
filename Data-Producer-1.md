@@ -185,12 +185,14 @@ void loop() {
 
 first we make a delay of five second (recommended by the library), after we read the data of sensor with `dht.readHumidity()`  and `dht.readTemperature()` for the function **`dht.readTemperature()`** the value by default(**false**) send the data in celsius and (**true**) in Fahrenheit. After, we make a data confirmation to be secure tu recive the correcet data.
 
-We implemented the full code on arduino like we  show below
-
+We implemented the full [code](https://github.com/virus-404/embedded-wind-turbine/wiki/esp01)  on arduino like we  show below
 
 <img src="https://user-images.githubusercontent.com/47976279/141440460-b913c69e-4f89-484e-882e-2d1258ecf290.jpeg" width="500" height="300" />
 
+you should see  something like this on serial monitor:
 
+<img src="https://user-images.githubusercontent.com/47976279/141441037-63af4836-9f1c-4f7b-9f48-ba8bf611c1a8.png
+" width="800" height="350" />
 
 ## On ESP01
 ## Implementando usando ESP01-HTML
