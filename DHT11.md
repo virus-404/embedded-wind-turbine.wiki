@@ -16,6 +16,19 @@ Once the specs are explained, it's time to understand how the sensor transmits i
 English
 The DHT11 model has 3 pins, GND grounding, for DATA data and for VCC power (from 3.5V to 5V). In the following image you can see the connection scheme with Arduino.
 
+### DHT11's libraries
 
+```
+// Incluimos librería
+#include <DHT.h>
+ 
+// Definimos el pin digital donde se conecta el sensor
+#define DHTPIN 2
+// Dependiendo del tipo de sensor
+#define DHTTYPE DHT11
+ 
+// Inicializamos el sensor DHT11
+DHT dht(DHTPIN, DHTTYPE);
+```
 
 
