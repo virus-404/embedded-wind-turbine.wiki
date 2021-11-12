@@ -1,6 +1,6 @@
 In this sections it is going to be explained the insides of DHT11 sensor.
 
-###Introduction to DHT11
+### Introduction to DHT11
 The sensor specs are as follow: 
 
 Although the sensor is digital the accuracy is not its strength, it can do the job in a warm weather such as Spain. 
@@ -11,7 +11,7 @@ Once the specs are explained, it's time to understand how the sensor transmits i
  4) 8 bits for the decimal (temperature side)
  5) 8 bits for party (to check that no data corruption occurred)
 
-###How to connect the DHT11 to the Arduino 
+### How to connect the DHT11 to the Arduino 
 
 English
 The DHT11 model has 3 pins, GND grounding, for DATA data and for VCC power (from 3.5V to 5V). In the following image you can see the connection scheme with Arduino.
