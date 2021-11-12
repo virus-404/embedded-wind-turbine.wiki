@@ -35,11 +35,26 @@ The process for the construction of the data producer 1 module will be the follo
 
 # ESP01-HTML
 
+As explained more widely on the [home page](https://github.com/virus-404/embedded-wind-turbine/wiki), each module of the project must be connect to a Wi-Fi network generated from the [NodeMCU-8266](https://github.com/virus-404/embedded-wind-turbine/wiki/NodeMCU) card; The data producing modules will only function as stations that send to the access point.
+
+If you still do not have the mqqt server, you can implement a Wifi connection that sends the information through an HTLM file to a local server on the computer. (This is one of the easiest ways to ensure that the DT1 connects to a Wi-Fi network and sends information through it.
+
 ```C
-#include <DHT.h>
-#include <DHT_U.h>
 #include <ESP8266WiFi.h>
+
+
+const char* ssid = "SSID";
+const char* password = "PASSWORD";
+
+IPAddress ip(192,168,1,34);  
+IPAddress gateway(192,168,1,1);   
+IPAddress subnet(255,255,255,0); 
+
+WiFiServer server(80);
 ```
+
+We started including the library for ESP 01 and the initial parameters that were explained [wifi implementation](https://github.com/virus-404/embedded-wind-turbine/wiki#WIFI-implementación) and [fixed ip](https://github.com/virus-404/embedded-wind-turbine/wiki#WIFI-implementación##Fixed-IP)
+
 # module DHT11
 [HDT11](https://programarfacil.com/blog/arduino-blog/sensor-dht11-temperatura-humedad-arduino/)
 
