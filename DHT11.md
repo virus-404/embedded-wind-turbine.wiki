@@ -3,7 +3,7 @@ In this sections it is going to be explained the insides of DHT11 sensor.
 ### Introduction to DHT11
 The sensor specs are as follow: 
 
-| Spec | Values          |
+| **Spec**| **Values**|
 | ------------- | ----------- |
 | Power | 3.5V to 5V |
 | Consumption | 2.5mA |
