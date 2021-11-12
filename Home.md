@@ -1,7 +1,7 @@
 [/Users/mfoulouyvesmarcel/Desktop/Accespoint.png](accessPoint)
 Welcome to the embedded-wind-turbine wiki!
 
-
+![image](https://user-images.githubusercontent.com/47976279/141505523-e5c082bb-fa66-4e23-b7ff-ed576185e96e.png)
 # About
 
 
