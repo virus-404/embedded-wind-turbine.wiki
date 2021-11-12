@@ -183,9 +183,12 @@ void loop() {
 }
 ```
 
-first we make a delay of five second (recommended by the library), after we read the data of sensor with `dht.readHumidity()`  and `dht.readTemperature()` for the function **`dht.readTemperature()`** the value by default(**false**) send the data in celsius and (**true**) in Fahrenheit.
+first we make a delay of five second (recommended by the library), after we read the data of sensor with `dht.readHumidity()`  and `dht.readTemperature()` for the function **`dht.readTemperature()`** the value by default(**false**) send the data in celsius and (**true**) in Fahrenheit. After, we make a data confirmation to be secure tu recive the correcet data.
 
-after, we make a data confirmation to be secure tu recive the correcet data.
+We implemented the full code on arduino like we  show below
+
+
+<img src="https://user-images.githubusercontent.com/47976279/141440460-b913c69e-4f89-484e-882e-2d1258ecf290.jpeg" width="500" height="300" />
 
 
 
