@@ -34,15 +34,15 @@ The DHT11 model has 3 pins, GND grounding, for DATA data and for VCC power (from
 ### DHT11's libraries
 
 ```
-// Incluimos librería
+// Include the library
 #include <DHT.h>
  
-// Definimos el pin digital donde se conecta el sensor
+// Define the digital pin where the sensor is connected
 #define DHTPIN 2
-// Dependiendo del tipo de sensor
+// Depending on the pin 
 #define DHTTYPE DHT11
  
-// Inicializamos el sensor DHT11
+// Initilize the sensor DHT11
 DHT dht(DHTPIN, DHTTYPE);
 ```
 
