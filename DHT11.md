@@ -9,7 +9,6 @@ The sensor specs are as follow:
 | Consumption | 2.5mA |
 | Output signal | Digital |
 | **Temperature**    |
-| ------------------------ |
 | Range | 0º to 50ºC|
 | Precision | at 25ºC ± 2ºC |
 | Resolution | 1ºC (8-bit) |
