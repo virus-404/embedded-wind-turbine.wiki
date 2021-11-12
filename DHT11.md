@@ -5,6 +5,11 @@ The sensor specs are as follow:
 
 ![image](https://github.com/virus-404/embedded-wind-turbine/blob/main/media/specsDHT11.png)
 
+| Spec | Values          |
+| ------------- | ----------- |
+| Help      | Display the help window.|
+| Close     | Closes a window     |
+
 Although the sensor is digital the accuracy is not its strength, it can do the job in a warm weather such as Spain. 
 Once the specs are explained, it's time to understand how the sensor transmits its data. As mentioned in the previous specs' sheet the signal it digital. As a consequence there is an encoding for the information transmition. According to the schematics of the manufacturer. The transmition consist of 5 bytes in the following order: 
  1) 8 bits of integer (humidity side)
