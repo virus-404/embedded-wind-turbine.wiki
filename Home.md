@@ -12,6 +12,8 @@ ds bjdbkjdlk
 #Serial comunication
 
 # WIFI implementación
+
+[link1](https://www.luisllamas.es/esp8266-esp32/page/7/)
 ## As Acess Point (Wifi_AP)
 ## As Station (Wifi_STA)
 ## Fixed IP
