@@ -22,6 +22,8 @@ Welcome to the embedded-wind-turbine wiki!
 *  At the end of these installations, you will have the possibility you should write from then on the code that you want for the use of your ESP
 [link1](https://www.luisllamas.es/esp8266-esp32/page/7/)
 ## As Acess Point (Wifi_AP)
+   In this part, we will present the code for implementing an access point on arduino
+    ![Code for access point](/Users/mfoulouyvesmarcel/Desktop/Accespoint.png)
 ## As Station (Wifi_STA)
 ## Fixed IP
 
