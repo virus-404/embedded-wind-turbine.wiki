@@ -135,8 +135,55 @@ Taking into account what we learned about the [DHT11](https://github.com/virus-4
 
 In this Wiki we will focus on explaining the implementation of the library in the code, the complete code can be found in [this link](https://programarfacil.com/blog/arduino-blog/sensor-dht11-temperatura-humedad-arduino/) or in [this same git](https://github.com/virus-404/embedded-wind-turbine/tree/main/Data_Producer_1/test/DHT11_Arduino)
 
-
 ## On arduino
+We begin by adding the `DHT.h` library, creating the pin to which the `DHTPIN 2` sensor will be connected _(pin2)_ and defining the type of sensor to use `DHTTYPE DHT11` since this library allows the use of another type of sensor
+
+finally we will start a dht sensor `DHT dht(DHTPIN, DHTTYPE)` that our program recognizes as being connected to the **2** pin and being of the **DHT11** type
+
+```C
+#include <DHT.h>
+ 
+#define DHTPIN 2
+#define DHTTYPE DHT11
+ 
+DHT dht(DHTPIN, DHTTYPE);
+```
+
+in the setup function we start the **dht** object
+
+```C
+void setup() {
+  dht.begin();
+}
+```
+
+and in the Loop function:
+
+```C
+void loop() {
+
+  delay(5000);
+ 
+  float h = dht.readHumidity();
+  // celsius by defoult
+  float t = dht.readTemperature();
+  // Fahrenheit
+  float f = dht.readTemperature(true);
+ 
+  if (isnan(h) || isnan(t) || isnan(f)) {
+    Serial.println("Error obteniendo los datos del sensor DHT11");
+    return;
+  }
+
+  // Fahrenheit by defoult
+  float hif = dht.computeHeatIndex(f, h);
+  //celsius
+  float hic = dht.computeHeatIndex(t, h, false);
+ 
+}
+```
+
+
 ## On ESP01
 ## Implementando usando ESP01-HTML
 
