@@ -63,6 +63,41 @@ void loop() {
 
 ```
 ## As Station (Wifi_STA)
+   In this part, we will present the code for implementing It as a station
+   
+   #include <ESP8266WiFi.h>
+#include <Ticker.h>
+
+const char* ssid = "******"; 
+const password* ssid = "******"; 
+
+IPAddress static_ip(192,168,1,22);
+IPAddress gateway(192,168,1,9);
+IPAddress subnet(255,255,255,0);
+
+void setup() {
+  // put your setup code here, to run once:
+   Serial.begin(115200);
+   Serial.println();
+
+   Serial.printf("connecting to %S\n", ssid);
+   WiFi.config(local_ip, gateway, subnet);
+   WiFi.begin(ssid,password);
+
+  while(WiFi.status() != WL_Connected){
+    delay(500);
+    Serial.print(".");
+    } 
+   
+   Serial.println();
+   Serial.print("connected, ip address");
+   Serial.println(WiFi.localIP());
+}
+
+void loop() {
+  // put your main code here, to run repeatedly:
+}
+
 ## Fixed IP
 
 # I2C comunication
