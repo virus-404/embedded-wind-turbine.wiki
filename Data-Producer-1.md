@@ -89,46 +89,7 @@ In the loop function we will create a client that connects to the server with th
   client.stop()
 ```
 
-The code is shown below
-
-```C
-  WiFiClient client = server.available();
-  
-  if (client) {
-    Serial.println("Nuevo cliente");
-    boolean blank_line = true;
-    while (client.connected()) {
-      if (client.available()) {
-        char c = client.read();
-        if (c == '\n' && blank_line) {
-            client.println("HTTP/1.1 200 OK");
-            client.println("Content-Type: text/html");
-            client.println("Connection: close");
-            client.println();
-            // Creamos el html para enviar
-            client.println("<!DOCTYPE HTML>");
-            client.println("<html>");
-            client.println("<head></head><body bgcolor='#3523E0'><h1>Edferoca</h1><h2>ESP8266 </h2><h4>Data"  "</h4>");
-            client.println("</body></html>");     
-            break;
-        }
-        if (c == '\n') {
-          // when starts reading a new line
-          blank_line = true;
-        }
-        else if (c != '\r') {
-          // when finds a character on the current line
-          blank_line = false;
-        }
-      }
-    }  
-    delay(1);
-    client.stop();
-    Serial.println("Cliente desconectado.");
-  }
-```
-
-the complete code is in [this link](https://github.com/virus-404/embedded-wind-turbine/tree/main/Data_Producer_1/test/Esp01_HTML/esp01_WifiAsClient_1.0)
+The complete code is in [this link](https://github.com/virus-404/embedded-wind-turbine/tree/main/Data_Producer_1/test/Esp01_HTML/esp01_WifiAsClient_1.0)
 
 ***
 
