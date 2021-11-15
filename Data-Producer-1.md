@@ -294,7 +294,11 @@ In addition to its use with `serial.print ()` commands to provide information on
  >  }
 > ```
 
-* Another function to draw the temperature and humidity symbols
+* Another function to draw the temperature and humidity symbols:
+since the code is very long, it is only explained that the following drawings were designed to accompany the data of the sample
+
+![temperatura_LCd](https://github.com/virus-404/embedded-wind-turbine/blob/main/media/temperatura_LCD.png)
+![humedad](https://github.com/virus-404/embedded-wind-turbine/blob/main/media/humedad_LCD.png)
 
 
 
