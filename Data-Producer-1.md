@@ -280,7 +280,7 @@ the code only combines both arts of the code allowing to write in the html the v
 # LCD Screen
 In addition to its use with `serial.print ()` commands to provide information on the connection process, the screen will be used to show the sensor information in a more understandable way; two functions were used for this:
  
-*Place at a strategic point on the screen and write the data obtained from the measurement:
+* Place at a strategic point on the screen and write the data obtained from the measurement:
 > ```C
  >  void LCDShow(){
  >  LCD.setY(47);
@@ -294,7 +294,23 @@ In addition to its use with `serial.print ()` commands to provide information on
  >  }
 > ```
 
+* Another function to draw the temperature and humidity symbols
+
+
+
 [lcd Biblioteca](https://www.arduino.cc/reference/en/libraries/sparkfun-graphic-lcd-serial-backpack/)
 
 
 [lcd page](https://blog.bricogeek.com/noticias/tutoriales/tutorial-arduino-pantalla-serial-lcd-128x64/)
+
+***
+
+# MQTT publisher
+
+
+***
+
+
+***
+
+# Data_Producer_1
