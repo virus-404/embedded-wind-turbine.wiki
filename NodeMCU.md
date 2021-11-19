@@ -1,1 +1,1 @@
-g
+For subscribing the program needs [pubsubclient](https://github.com/knolleary/pubsubclient) library. 
